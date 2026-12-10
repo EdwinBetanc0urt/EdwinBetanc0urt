@@ -83,13 +83,21 @@ English | [Spanish](./README.es.md)
 </table>
 
 
-* ERP:
+* ERP & Reporting:
 
 <table>
   <tr>
     <td align="center" width="96">
       <img alt="ADempiere" width="48" height="48" src="./icons/adempiere/adempiere.svg"/>
       <br>ADempiere
+    </td>
+    <td align="center" width="96">
+      <img alt="ZK Framework" width="48" height="48" src="./icons/zk/zk.svg"/>
+      <br>ZK Framework
+    </td>
+    <td align="center" width="96">
+      <img alt="JasperReports" width="48" height="48" src="./icons/jasperreports/jasperreports.svg"/>
+      <br>JasperReports
     </td>
   </tr>
 </table>
