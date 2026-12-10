@@ -122,7 +122,7 @@ Español | [Inglés](./README.md)
   </tr>
   <tr>
     <td align="center" width="96">
-      <img alt="Vue.js" height="42px" src="./icons/vue/vue.svg"/>
+      <img alt="Vue.js" width="48" height="48" src="./icons/vue/vue.svg"/>
       <br>Vue.js
     </td>
     <td align="center" width="96">
@@ -188,7 +188,7 @@ Español | [Inglés](./README.md)
       <br>PostgreSQL
     </td>
     <td align="center" width="96">
-      <img alt="MySQL" width="48" height="48" src="./icons/mysql/mysql-light.svg"/>
+      <img alt="MySQL" width="48" height="48" src="./icons/mysql/mysql-dolphin.svg"/>
       <br>MySQL
     </td>
     <td align="center" width="96">
@@ -246,8 +246,8 @@ Español | [Inglés](./README.md)
       <br>Nginx
     </td>
     <td align="center" width="96">
-      <img alt="Apache HTTP Server" width="48" height="48" src="./icons/apache/apache.svg"/>
-      <br>Apache HTTP Server
+      <img alt="Apache HTTP" width="48" height="48" src="./icons/apache/apache.svg"/>
+      <br>Apache HTTP
     </td>
     <td align="center" width="96">
       <img alt="Linux" width="48" height="48" src="./icons/linux/linux.svg"/>
@@ -389,12 +389,12 @@ Español | [Inglés](./README.md)
       <img alt="Qdrant" width="48" height="48" src="./icons/qdrant/qdrant.svg"/>
       <br>Qdrant
     </td>
+  </tr>
+  <tr>
     <td align="center" width="96">
       <img alt="Hugging Face" width="48" height="48" src="./icons/huggingface/huggingface.svg"/>
       <br>Hugging Face
     </td>
-  </tr>
-  <tr>
     <td align="center" width="96">
       <img alt="WhatsApp (Meta API)" width="48" height="48" src="./icons/whatsapp/whatsapp.svg"/>
       <br>WhatsApp (Meta API)
@@ -436,8 +436,8 @@ Español | [Inglés](./README.md)
       <br>VS Code
     </td>
     <td align="center" width="96">
-      <img alt="OpenAPI / Swagger" width="48" height="48" src="./icons/swagger/swagger.svg"/>
-      <br>OpenAPI / Swagger
+      <img alt="Swagger / OpenAPI" width="48" height="48" src="./icons/swagger/swagger.svg"/>
+      <br>Swagger / OpenAPI
     </td>
     <td align="center" width="96">
       <img alt="Postman" width="48" height="48" src="./icons/postman/postman.svg"/>
@@ -450,7 +450,7 @@ Español | [Inglés](./README.md)
       <br>Gradle
     </td>
     <td align="center" width="96">
-      <img alt="npm" width="48" height="48" src="./icons/npm/npm.svg"/>
+      <img alt="npm" width="48" height="48" src="./icons/npm/npm-square.svg"/>
       <br>npm
     </td>
     <td align="center" width="96">
