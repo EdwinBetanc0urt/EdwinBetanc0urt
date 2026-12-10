@@ -212,6 +212,10 @@ English | [Spanish](./README.es.md)
       <img alt="MongoDB" width="48" height="48" src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg"/>
       <br>MongoDB
     </td>
+    <td align="center" width="96">
+      <img alt="Pentaho (ETL)" width="48" height="48" src="./icons/pentaho/pentaho.svg"/>
+      <br>Pentaho (ETL)
+    </td>
   </tr>
 </table>
 
