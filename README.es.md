@@ -221,13 +221,17 @@ Español | [Inglés](./README.md)
 </table>
 
 
-* Integración de Datos:
+* Integración y Automatización:
 
 <table>
   <tr>
     <td align="center" width="96">
       <img alt="Pentaho (ETL)" width="48" height="48" src="./icons/pentaho/pentaho.svg"/>
       <br>Pentaho (ETL)
+    </td>
+    <td align="center" width="96">
+      <img alt="n8n" width="48" height="48" src="./icons/n8n/n8n.svg"/>
+      <br>n8n
     </td>
   </tr>
 </table>
@@ -360,15 +364,11 @@ Español | [Inglés](./README.md)
       <br>MCP
     </td>
     <td align="center" width="96">
-      <img alt="n8n" width="48" height="48" src="./icons/n8n/n8n.svg"/>
-      <br>n8n
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
       <img alt="Anthropic API" width="48" height="48" src="./icons/anthropic/anthropic.svg"/>
       <br>Anthropic API
     </td>
+  </tr>
+  <tr>
     <td align="center" width="96">
       <img alt="Gemini" width="48" height="48" src="./icons/gemini/gemini.svg"/>
       <br>Gemini
@@ -389,12 +389,12 @@ Español | [Inglés](./README.md)
       <img alt="Qdrant" width="48" height="48" src="./icons/qdrant/qdrant.svg"/>
       <br>Qdrant
     </td>
-  </tr>
-  <tr>
     <td align="center" width="96">
       <img alt="Hugging Face" width="48" height="48" src="./icons/huggingface/huggingface.svg"/>
       <br>Hugging Face
     </td>
+  </tr>
+  <tr>
     <td align="center" width="96">
       <img alt="WhatsApp (Meta API)" width="48" height="48" src="./icons/whatsapp/whatsapp.svg"/>
       <br>WhatsApp (Meta API)
