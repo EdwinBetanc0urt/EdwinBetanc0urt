@@ -82,6 +82,10 @@ Español | [Inglés](./README.md)
       <img alt="Strapi" width="48" height="48" src="./icons/strapi/strapi.svg"/>
       <br>Strapi
     </td>
+    <td align="center" width="96">
+      <img alt="FastAPI" width="48" height="48" src="./icons/fastapi/fastapi.svg"/>
+      <br>FastAPI
+    </td>
   </tr>
 </table>
 
@@ -280,6 +284,10 @@ Español | [Inglés](./README.md)
       <img alt="Kafka" width="48" height="48" src="./icons/kafka/kafka.svg"/>
       <br>Kafka
     </td>
+    <td align="center" width="96">
+      <img alt="RabbitMQ" width="48" height="48" src="./icons/rabbitmq/rabbitmq.svg"/>
+      <br>RabbitMQ
+    </td>
   </tr>
 </table>
 
@@ -345,6 +353,50 @@ Español | [Inglés](./README.md)
     <td align="center" width="96">
       <img alt="n8n" width="48" height="48" src="./icons/n8n/n8n.svg"/>
       <br>n8n
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img alt="Anthropic API" width="48" height="48" src="./icons/anthropic/anthropic.svg"/>
+      <br>Anthropic API
+    </td>
+    <td align="center" width="96">
+      <img alt="Gemini" width="48" height="48" src="./icons/gemini/gemini.svg"/>
+      <br>Gemini
+    </td>
+    <td align="center" width="96">
+      <img alt="LlamaIndex" width="48" height="48" src="./icons/llamaindex/llamaindex.svg"/>
+      <br>LlamaIndex
+    </td>
+    <td align="center" width="96">
+      <img alt="RAG" width="48" height="48" src="./icons/ai/rag.svg"/>
+      <br>RAG
+    </td>
+    <td align="center" width="96">
+      <img alt="Qdrant" width="48" height="48" src="./icons/qdrant/qdrant.svg"/>
+      <br>Qdrant
+    </td>
+    <td align="center" width="96">
+      <img alt="Hugging Face" width="48" height="48" src="./icons/huggingface/huggingface.svg"/>
+      <br>Hugging Face
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img alt="WhatsApp (Meta API)" width="48" height="48" src="./icons/whatsapp/whatsapp.svg"/>
+      <br>WhatsApp (Meta API)
+    </td>
+    <td align="center" width="96">
+      <img alt="Telegram Bots" width="48" height="48" src="./icons/telegram/telegram.svg"/>
+      <br>Bots de Telegram
+    </td>
+    <td align="center" width="96">
+      <img alt="Discord Bots" width="48" height="48" src="./icons/discord/discord.svg"/>
+      <br>Bots de Discord
+    </td>
+    <td align="center" width="96">
+      <img alt="Web Assistant (Gemini)" width="48" height="48" src="./icons/ai/web-assistant.svg"/>
+      <br>Asistente Web (Gemini)
     </td>
   </tr>
 </table>
