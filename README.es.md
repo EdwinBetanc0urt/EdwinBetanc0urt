@@ -217,6 +217,14 @@ Español | [Inglés](./README.md)
       <img alt="MongoDB" width="48" height="48" src="./icons/mongodb/mongodb.svg"/>
       <br>MongoDB
     </td>
+  </tr>
+</table>
+
+
+* Integración de Datos:
+
+<table>
+  <tr>
     <td align="center" width="96">
       <img alt="Pentaho (ETL)" width="48" height="48" src="./icons/pentaho/pentaho.svg"/>
       <br>Pentaho (ETL)
