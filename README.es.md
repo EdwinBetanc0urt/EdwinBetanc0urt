@@ -1,18 +1,3 @@
-<!--
-**EdwinBetanc0urt/EdwinBetanc0urt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 <h1 align="center">
   Hola 👋, soy <a href="https://github.com/EdwinBetanc0urt">Edwin Betancourt</a>
 </h1>
@@ -26,7 +11,7 @@ Here are some ideas to get you started:
 <a href='mailto:EdwinBetanc0urt@outlook.com'>
   <img alt="email" src="./icons/contact/email4.svg" height='18px'/>
 </a>
-<a href='https:/discordapp.com/users/EdwinBetanc0urt/'>
+<a href='https://discord.com/users/600677127356153886'>
   <img alt="discord" src="./icons/contact/discord.svg" height='18px'/>
 </a>
 
@@ -36,11 +21,19 @@ Español | [Inglés](./README.md)
 
 ---
 
+### 👨‍💻 Sobre mí
+
+- 🏢 Especialista en el ERP **ADempiere**: desarrollos a medida, customizaciones y consultoría.
+- 🔌 Integraciones del ERP con aplicaciones y servicios de terceros.
+- 🤖 Asistentes y agentes de IA con Claude, Gemini, MCP y RAG, además de chatbots en WhatsApp, Telegram y web.
+- 📱 Apps móviles con Flutter, back-end con Spring Boot y front-end con Vue / Nuxt.
+- ☁️ Servidores VPS, despliegues con Docker Compose y dominios en Cloudflare.
+
 ## 🏆 Perfil Github
 
 ### 🔨 Lenguajes de Programación y Herramientas:
 
-* Servidor:
+* Back-End:
 
 <table>
   <tr>
@@ -90,16 +83,28 @@ Español | [Inglés](./README.md)
 </table>
 
 
-* Cliente:
+* ERP:
 
 <table>
   <tr>
     <td align="center" width="96">
-      <img alt="HTML" width="48" height="48" src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-icon.svg"/>
+      <img alt="ADempiere" width="48" height="48" src="./icons/adempiere/adempiere.svg"/>
+      <br>ADempiere
+    </td>
+  </tr>
+</table>
+
+
+* Front-End:
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img alt="HTML" width="48" height="48" src="./icons/html/html5.svg"/>
       <br>HTML
     </td>
     <td align="center" width="96">
-      <img alt="CSS" width="48" height="48" src="https://www.vectorlogo.zone/logos/w3_css/w3_css-icon.svg"/>
+      <img alt="CSS" width="48" height="48" src="./icons/css/css3.svg"/>
       <br>CSS
     </td>
     <td align="center" width="96">
@@ -111,7 +116,7 @@ Español | [Inglés](./README.md)
       <br>TypeScript
     </td>
     <td align="center" width="96">
-      <img alt="Sass" width="48" height="48" src="https://www.vectorlogo.zone/logos/sass-lang/sass-lang-icon.svg"/>
+      <img alt="Sass" width="48" height="48" src="./icons/sass/sass-lang.svg"/>
       <br>Sass
     </td>
   </tr>
@@ -174,7 +179,7 @@ Español | [Inglés](./README.md)
 </table>
 
 
-* Base de Datos:
+* Bases de Datos:
 
 <table>
   <tr>
@@ -183,25 +188,25 @@ Español | [Inglés](./README.md)
       <br>PostgreSQL
     </td>
     <td align="center" width="96">
-      <img alt="MySQL" width="48" height="48" src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg"/>
+      <img alt="MySQL" width="48" height="48" src="./icons/mysql/mysql-light.svg"/>
       <br>MySQL
     </td>
     <td align="center" width="96">
-      <img alt="MariaDB" width="48" height="48" src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg"/>
+      <img alt="MariaDB" width="48" height="48" src="./icons/mariadb/mariadb.svg"/>
       <br>MariaDB
     </td>
     <td align="center" width="96">
-      <img alt="SQLite" width="48" height="48" src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg"/>
+      <img alt="SQLite" width="48" height="48" src="./icons/sqlite/sqlite.svg"/>
       <br>SQLite
     </td>
   </tr>
   <tr>
     <td align="center" width="96">
-      <img alt="Redis" width="48" height="48" src="https://www.vectorlogo.zone/logos/redis/redis-icon.svg"/>
+      <img alt="Redis" width="48" height="48" src="./icons/redis/redis.svg"/>
       <br>Redis
     </td>
     <td align="center" width="96">
-      <img alt="Elasticsearch" width="48" height="48" src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg"/>
+      <img alt="Elasticsearch" width="48" height="48" src="./icons/elasticsearch/elasticsearch.svg"/>
       <br>Elasticsearch
     </td>
     <td align="center" width="96">
@@ -209,7 +214,7 @@ Español | [Inglés](./README.md)
       <br>OpenSearch
     </td>
     <td align="center" width="96">
-      <img alt="MongoDB" width="48" height="48" src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg"/>
+      <img alt="MongoDB" width="48" height="48" src="./icons/mongodb/mongodb.svg"/>
       <br>MongoDB
     </td>
     <td align="center" width="96">
@@ -225,16 +230,16 @@ Español | [Inglés](./README.md)
 <table>
   <tr>
     <td align="center" width="96">
-      <img alt="Docker" width="48" height="48" src="./icons/docker/docker.svg"/>
-      <br>Docker
+      <img alt="Docker / Compose" width="48" height="48" src="./icons/docker/docker.svg"/>
+      <br>Docker / Compose
     </td>
     <td align="center" width="96">
       <img alt="Nginx" width="48" height="48" src="./icons/nginx/nginx.svg"/>
       <br>Nginx
     </td>
     <td align="center" width="96">
-      <img alt="Http Apache" width="48" height="48" src="https://www.vectorlogo.zone/logos/apache/apache-icon.svg"/>
-      <br>Http Apache
+      <img alt="Apache HTTP Server" width="48" height="48" src="./icons/apache/apache.svg"/>
+      <br>Apache HTTP Server
     </td>
     <td align="center" width="96">
       <img alt="Linux" width="48" height="48" src="./icons/linux/linux.svg"/>
@@ -247,27 +252,13 @@ Español | [Inglés](./README.md)
   </tr>
   <tr>
     <td align="center" width="96">
-      <img alt="Shell" width="48" height="48" src="https://www.vectorlogo.zone/logos/shell/shell-icon.svg"/>
-      <br>Shell
-    </td>
-    <td align="center" width="96">
       <img alt="Bash" width="48" height="48" src="./icons/bash/bash.svg"/>
       <br>Bash
     </td>
     <td align="center" width="96">
-      <img alt="Powershell" width="48" height="48" src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_128.svg"/>
-      <br>Powershell
+      <img alt="PowerShell" width="48" height="48" src="./icons/powershell/powershell.svg"/>
+      <br>PowerShell
     </td>
-    <td align="center" width="96">
-      <img alt="Gradle" width="48" height="48" src="https://www.vectorlogo.zone/logos/gradle/gradle-icon.svg"/>
-      <br>Gradle
-    </td>
-    <td align="center" width="96">
-      <img alt="Apache Ant" width="48" height="48" src="https://www.vectorlogo.zone/logos/apache_ant/apache_ant-icon.svg"/>
-      <br>Apache Ant
-    </td>
-  </tr>
-  <tr>
     <td align="center" width="96">
       <img alt="Ansible" width="48" height="48" src="./icons/ansible/ansible.svg"/>
       <br>Ansible
@@ -280,6 +271,8 @@ Español | [Inglés](./README.md)
       <img alt="Envoy" width="48" height="48" src="./icons/envoy/envoy.svg"/>
       <br>Envoy
     </td>
+  </tr>
+  <tr>
     <td align="center" width="96">
       <img alt="gRPC" width="48" height="48" src="./icons/grpc/grpc.svg"/>
       <br>gRPC
@@ -319,12 +312,16 @@ Español | [Inglés](./README.md)
   </tr>
   <tr>
     <td align="center" width="96">
-      <img alt="AWS S3" width="48" height="48" src="./icons/aws-s3/aws-s3.svg"/>
-      <br>AWS S3
+      <img alt="VPS Servers" width="48" height="48" src="./icons/vps/vps.svg"/>
+      <br>Servidores VPS
     </td>
     <td align="center" width="96">
-      <img alt="Cloudflare R2" width="48" height="48" src="./icons/cloudflare/cloudflare.svg"/>
-      <br>Cloudflare R2
+      <img alt="Cloudflare (DNS / R2)" width="48" height="48" src="./icons/cloudflare/cloudflare.svg"/>
+      <br>Cloudflare (DNS / R2)
+    </td>
+    <td align="center" width="96">
+      <img alt="AWS S3" width="48" height="48" src="./icons/aws-s3/aws-s3.svg"/>
+      <br>AWS S3
     </td>
   </tr>
 </table>
@@ -415,42 +412,42 @@ Español | [Inglés](./README.md)
       <br>Git
     </td>
     <td align="center" width="96">
-      <img alt="GitHub" width="48" height="48" src="https://www.vectorlogo.zone/logos/github/github-tile.svg"/>
+      <img alt="GitHub" width="48" height="48" src="./icons/github/github.svg"/>
       <br>GitHub
     </td>
     <td align="center" width="96">
-      <img alt="GitLab" width="48" height="48" src="https://www.vectorlogo.zone/logos/gitlab/gitlab-icon.svg"/>
+      <img alt="GitLab" width="48" height="48" src="./icons/gitlab/gitlab.svg"/>
       <br>GitLab
     </td>
     <td align="center" width="96">
-      <img alt="Packagist" width="48" height="48" src="icons/php/packagist.png"/>
-      <br>Packagist
+      <img alt="VS Code" width="48" height="48" src="./icons/vscode/vscode.svg"/>
+      <br>VS Code
     </td>
     <td align="center" width="96">
       <img alt="OpenAPI / Swagger" width="48" height="48" src="./icons/swagger/swagger.svg"/>
       <br>OpenAPI / Swagger
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img alt="npm" width="48" height="48" src="https://www.vectorlogo.zone/logos/npmjs/npmjs-ar21.svg"/>
-      <br>npm
-    </td>
-    <td align="center" width="96">
-      <img alt="yarn" width="48" height="48" src="https://www.vectorlogo.zone/logos/yarnpkg/yarnpkg-icon.svg"/>
-      <br>yarn
-    </td>
-    <td align="center" width="96">
-      <img alt="Vs Code" width="48" height="48" src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg"/>
-      <br>Vs Code
-    </td>
-    <td align="center" width="96">
-      <img alt="Eclipse" width="48" height="48" src="https://www.vectorlogo.zone/logos/eclipse/eclipse-icon.svg"/>
-      <br>Eclipse
-    </td>
     <td align="center" width="96">
       <img alt="Postman" width="48" height="48" src="./icons/postman/postman.svg"/>
       <br>Postman
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img alt="Gradle" width="48" height="48" src="./icons/gradle/gradle.svg"/>
+      <br>Gradle
+    </td>
+    <td align="center" width="96">
+      <img alt="npm" width="48" height="48" src="./icons/npm/npm.svg"/>
+      <br>npm
+    </td>
+    <td align="center" width="96">
+      <img alt="yarn" width="48" height="48" src="./icons/yarn/yarn.svg"/>
+      <br>yarn
+    </td>
+    <td align="center" width="96">
+      <img alt="pnpm" width="48" height="48" src="./icons/pnpm/pnpm.svg"/>
+      <br>pnpm
     </td>
   </tr>
 </table>
@@ -461,5 +458,5 @@ Español | [Inglés](./README.md)
 <hr>
 
 <a alt="Paypal Me" href="https://www.paypal.me/EdwinBetanc0urt" target="_blank">
-  <img alt="PayPal" src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" />
+  <img alt="PayPal" src="./icons/contact/paypal.svg" />
 </a>
