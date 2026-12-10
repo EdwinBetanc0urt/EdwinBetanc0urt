@@ -374,6 +374,10 @@ Español | [Inglés](./README.md)
       <br>Gemini
     </td>
     <td align="center" width="96">
+      <img alt="NotebookLM" width="48" height="48" src="./icons/notebooklm/notebooklm.svg"/>
+      <br>NotebookLM
+    </td>
+    <td align="center" width="96">
       <img alt="LlamaIndex" width="48" height="48" src="./icons/llamaindex/llamaindex.svg"/>
       <br>LlamaIndex
     </td>
